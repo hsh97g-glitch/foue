@@ -1,0 +1,12 @@
+pillow
+numpy
+opencv-python-headless
+torch==2.1.0
+torchvision==0.16.0
+realesrgan
+codeformer
+onnxruntime
+fastapi
+uvicorn
+python-multipart
+aiofiles
